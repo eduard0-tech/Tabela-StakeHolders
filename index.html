@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Stakeholders - TCC Unifor</title>
+    <style>
+        /* Estilos gerais mobile-first */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            font-size: 1.5em;
+        }
+
+        thead {
+            display: none;
+        }
+
+        tr {
+            display: block;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+            border: 1px solid #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        td:last-child {
+            border-bottom: none;
+        }
+
+        /* Exibe label antes do conteúdo no mobile */
+        td {
+            display: flex;
+            /* Força o uso de flexbox */
+            flex-direction: column;
+            /* Empilha os itens verticalmente (tópico e conteúdo) */
+            padding: 16px;
+            border-bottom: 1px solid #f0f0f0;
+            text-align: left;
+        }
+
+        td[data-label]:before {
+            content: attr(data-label);
+            display: block;
+            font-weight: bold;
+            color: #004a80;
+            font-size: 0.9em;
+            margin-bottom: 6px;
+        }
+
+
+        /* Estilos para telas maiores (desktop) */
+        @media (min-width: 768px) {
+            body {
+                padding: 32px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            thead {
+                display: table-header-group;
+            }
+
+            tr {
+                display: table-row;
+                border: none;
+                box-shadow: none;
+                margin-bottom: 0;
+            }
+
+            tbody tr:hover {
+                background-color: #eaf6ff;
+            }
+
+            td {
+                display: table-cell;
+                padding: 16px 20px;
+                border-bottom: 1px solid #e0e0e0;
+            }
+
+            td[data-label]:before {
+                display: none;
+                content: "";
+            }
+
+            .table-container {
+                max-width: 1100px;
+                margin: 0 auto;
+                background-color: #ffffff;
+                border-radius: 8px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+                overflow: hidden;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+            thead th {
+                background-color: #004a80;
+                color: #ffffff;
+                font-weight: 600;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+            tbody td:first-child {
+                font-weight: 700;
+                color: #004a80;
+            }
+
+            tbody tr:last-child td {
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Tabela de Stakeholders: Projeto de Formatação de TCCs (Unifor)</h1>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Cargo</th>
+                    <th>Tipo de Stakeholder</th>
+                    <th>Nível de Envolvimento</th>
+                    <th>Quando Deve Haver Envolvimento</th>
+                    <th>Necessidades</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Nome">Aluno de TCC</td>
+                    <td data-label="Cargo">Autor do Trabalho</td>
+                    <td data-label="Tipo">Produto - 1º Grau</td>
+                    <td data-label="Nível">Decide</td>
+                    <td data-label="Quando">Durante todo o projeto</td>
+                    <td data-label="Necessidades">
+                        - Ferramenta intuitiva e que economize tempo.<br>
+                        - Garantia de que a formatação está 100% correta com as normas da ABNT/Unifor.<br>
+                        - Suporte rápido para tirar dúvidas.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Professor Orientador</td>
+                    <td data-label="Cargo">Orientador do TCC</td>
+                    <td data-label="Tipo">Produto - 2º Grau</td>
+                    <td data-label="Nível">Consultar</td>
+                    <td data-label="Quando">Na validação da versão final</td>
+                    <td data-label="Necessidades">
+                        - Focar na revisão do conteúdo, sem se preocupar com a formatação.<br>
+                        - Garantir que o aluno entregará o trabalho conforme as normas exigidas.<br>
+                        - Facilidade para adicionar comentários no documento já formatado.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Banca Examinadora</td>
+                    <td data-label="Cargo">Professores Avaliadores</td>
+                    <td data-label="Tipo">Produto - 2º Grau</td>
+                    <td data-label="Nível">Consultar</td>
+                    <td data-label="Quando">Na fase de avaliação</td>
+                    <td data-label="Necessidades">
+                        - Receber um documento com leitura agradável e profissional.<br>
+                        - Legibilidade, para que a formatação não atrapalhe a avaliação do mérito do trabalho.<br>
+                        - Padronização entre os trabalhos avaliados.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Biblioteca da Unifor</td>
+                    <td data-label="Cargo">Responsável pelo Acervo e Normas</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Parceiro</td>
+                    <td data-label="Quando">Sempre que houver mudança nas normas</td>
+                    <td data-label="Necessidades">
+                        - Garantir a padronização de todos os TCCs que entram no acervo.<br>
+                        - Ser a fonte oficial para as regras de formatação da ferramenta.<br>
+                        - Reduzir o número de alunos com dúvidas sobre normas.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Coordenador de Curso</td>
+                    <td data-label="Cargo">Gestor Acadêmico</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Informar</td>
+                    <td data-label="Quando">No início e no fim do projeto</td>
+                    <td data-label="Necessidades">
+                        - Aumentar a qualidade e o padrão das entregas de TCCs do seu curso.<br>
+                        - Ter dados sobre a adesão dos alunos à ferramenta.<br>
+                        - Melhorar os indicadores de satisfação dos alunos.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Secretaria Acadêmica</td>
+                    <td data-label="Cargo">Setor Administrativo</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Informar</td>
+                    <td data-label="Quando">Na fase de entrega dos documentos</td>
+                    <td data-label="Necessidades">
+                        - Receber os documentos finais de forma padronizada.<br>
+                        - Agilizar o processo administrativo de recebimento e registro do TCC.<br>
+                        - Reduzir erros de documentação por parte dos alunos.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Setor de TI da Unifor</td>
+                    <td data-label="Cargo">Suporte e Infraestrutura</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Parceiro</td>
+                    <td data-label="Quando">Durante o desenvolvimento e implantação</td>
+                    <td data-label="Necessidades">
+                        - Garantir a segurança da informação e a privacidade dos dados.<br>
+                        - Avaliar a compatibilidade com os sistemas da universidade.<br>
+                        - Entender os requisitos de manutenção e suporte técnico.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Núcleo de Apoio (NADD)</td>
+                    <td data-label="Cargo">Apoio Discente e Docente</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Parceiro</td>
+                    <td data-label="Quando">Na divulgação e treinamento</td>
+                    <td data-label="Necessidades">
+                        - Incorporar a ferramenta em seus workshops de metodologia científica.<br>
+                        - Ter uma solução eficaz para recomendar aos alunos com dificuldades.<br>
+                        - Material de apoio para ajudar a divulgar a ferramenta.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Pró-Reitoria de Graduação</td>
+                    <td data-label="Cargo">Gestão Superior Acadêmica</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Decide</td>
+                    <td data-label="Quando">Na aprovação e avaliação do projeto</td>
+                    <td data-label="Necessidades">
+                        - Elevar o padrão de qualidade dos trabalhos acadêmicos da instituição.<br>
+                        - Apoiar projetos de inovação que beneficiem o corpo discente.<br>
+                        - Ver resultados positivos em indicadores de qualidade acadêmica.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Diretoria Financeira</td>
+                    <td data-label="Cargo">Gestão de Recursos</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Informar</td>
+                    <td data-label="Quando">Se houver custos envolvidos</td>
+                    <td data-label="Necessidades">
+                        - Entender o custo-benefício do projeto.<br>
+                        - Análise de viabilidade financeira e retorno sobre o investimento.<br>
+                        - Manter os custos dentro do orçamento previsto.
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Nome">Equipe do Projeto</td>
+                    <td data-label="Cargo">Desenvolvedor(es)</td>
+                    <td data-label="Tipo">Projeto</td>
+                    <td data-label="Nível">Parceiro</td>
+                    <td data-label="Quando">Durante todo o projeto</td>
+                    <td data-label="Necessidades">
+                        - Ter acesso claro aos requisitos e às regras de negócio.<br>
+                        - Receber feedback contínuo dos usuários e stakeholders.<br>
+                        - Ter autonomia para tomar decisões técnicas.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+
+</html>
